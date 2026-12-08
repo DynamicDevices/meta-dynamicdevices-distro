@@ -18,6 +18,7 @@ CORE_IMAGE_BASE_INSTALL += " \
    htop \
    gst-instruments \
    tcpdump \
+   usbip-tools \
    pv \
    sysstat \
    ser2net \
